@@ -25,3 +25,11 @@
 - **Testes implementados:** 15+ verificações automatizadas
 - **Documentação:** 1000+ palavras em README e guias
 - **Problemas resolvidos:** 3+ issues de compatibilidade
+
+## 🔑 Senhas (boa prática)
+As senhas do banco **não ficam no código**. Antes de subir o laboratório:
+```bash
+cp docker/.env.example docker/.env   # edite e troque as senhas
+docker compose -f docker/docker-compose.yml --env-file docker/.env up -d
+```
+O arquivo `docker/.env` está no `.gitignore` e nunca vai para o GitHub.
